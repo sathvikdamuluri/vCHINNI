@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --bg: #101c1b;
+  --bg: #fc94af;
   --panel: #172725;
   --panel2: #1d302d;
   --line: #2b403a;
@@ -19,8 +19,8 @@
 body {
   margin: 0;
   background:
-    radial-gradient(ellipse at 80% 0%, #233b31 0%, transparent 42%), var(--bg);
-  color: var(--ink);
+  radial-gradient(ellipse at 80% 0%, #ffd1dc 0%, transparent 42%),
+  var(--bg);
   min-height: 100vh;
 }
 button,
