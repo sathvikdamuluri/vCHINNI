@@ -1,0 +1,16 @@
+{
+  "name": "vchinni-vellore",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cheerio": "1.1.2"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

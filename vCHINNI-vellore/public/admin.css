@@ -1,0 +1,136 @@
+.admin-main {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 30px 24px 60px;
+}
+.admin-main [hidden] {
+  display: none !important;
+}
+.admin-header,
+.admin-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.admin-header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 32px;
+}
+.admin-header a {
+  text-decoration: none;
+}
+.admin-login {
+  max-width: 470px;
+  margin: 10vh auto 0;
+  padding: 30px;
+}
+.admin-login h1,
+.admin-title h1 {
+  margin: 8px 0;
+}
+.admin-login p {
+  line-height: 1.6;
+}
+.admin-login form {
+  margin-top: 25px;
+}
+.admin-login .primary {
+  width: 100%;
+  margin-top: 8px;
+}
+.admin-error {
+  color: var(--danger);
+  font-size: 13px;
+  margin-top: 5px;
+}
+.admin-title {
+  margin-bottom: 25px;
+  align-items: flex-end;
+}
+.admin-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.admin-metrics .metric {
+  display: block;
+  margin-top: 14px;
+}
+.admin-table-card {
+  margin-bottom: 18px;
+}
+.admin-table-header {
+  padding-bottom: 16px;
+  flex-wrap: wrap;
+}
+.admin-table-header h2 {
+  margin-bottom: 5px;
+}
+.admin-table-header input {
+  width: min(100%, 260px);
+}
+.admin-table-scroll {
+  overflow-x: auto;
+}
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.admin-table td,
+.admin-table th {
+  padding: 15px 12px;
+  border-bottom: 1px solid var(--line);
+}
+.admin-table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+.admin-table td:first-child {
+  font-weight: 600;
+  color: var(--ink);
+}
+.admin-table td:last-child {
+  color: var(--muted);
+}
+.admin-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.admin-empty {
+  text-align: center;
+  padding: 25px 10px;
+  color: var(--muted);
+}
+#admin-message {
+  margin-bottom: 18px;
+}
+@media (max-width: 600px) {
+  .admin-main {
+    padding: 18px 15px 35px;
+  }
+  .admin-header {
+    font-size: 12px;
+  }
+  .admin-header .brand {
+    font-size: 16px;
+  }
+  .admin-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .admin-metrics {
+    grid-template-columns: 1fr;
+  }
+  .admin-login {
+    margin-top: 3vh;
+    padding: 22px;
+  }
+  .admin-table-card {
+    padding: 14px;
+  }
+}
